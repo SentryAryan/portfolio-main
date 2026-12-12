@@ -38,6 +38,6 @@
   },
   "description": "Aryan — portfolio (Vite + React + TypeScript)",
   "engines": {
-    "node": "\""
+    "node": ">=20"
   }
 }
